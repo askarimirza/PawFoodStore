@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="icon" href="paw.png">
+
+</head>
+<body>
+    <!--header-->
+    <header class="w-full h-[100px] bg-white flex items-center justify-between px-4 sm:px-6">
+        <!-- Left section - hidden on mobile, visible on md+ -->
+        <div class="hidden md:flex justify-evenly items-center gap-6 lg:gap-8">
+            <h1 class="text-5xl text-black font-bold ">P<span class="text-orange-800">A</span>W</h1>
+            <a href="index.html">Home</a>
+            <a href="#">Product</a>
+            <a href="">About</a>
+        </div>
+
+        <!-- Hamburger Menu - visible on mobile, hidden on md+ -->
+        <div class="block md:hidden">
+            <button>
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Right section - always visible -->
+        <div class="flex items-center gap-6">
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+            <a href="">
+                <i class="fa-solid fa-bell"></i>
+            </a>
+            <a href="login.html">
+                <img class="w-8 h-8 rounded-full border-2 object-cover"
+                    src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
+            </a>
+        </div>
+    </header>
+    <!--hero-->
+    <main class="flex justify-center items-center bg-rose-100/30">
+        <div>
+        <div>
+            <img class="h-[300px] w-[350px]" src="https://m.media-amazon.com/images/G/31/cart/empty/kettle-desaturated._CB424694257_.svg" alt="cartimg">
+            
+        </div>
+        <div class="w-[350px] text-center text-gray-500" >
+            <h3 class="font-bold ">Your Cart Is Empty!</h3>
+            <p class="text-gray-500 mb-4" >Looks like you have added nothing to your cart.</p>
+            <a href="index.html">
+            <button class="h-10 w-50 bg-rose-600 rounded text-white">Explore More</button>
+            </a>
+        </div>
+        </div>
+    </main>
+    <!--Footer-->
+     <footer class="w-full text-gray-500 bg-white mt-4 py-8 px-4 gap-[65%] ">
+        <div class="flex items-center justify-between mb-4 border-b-1 ">
+
+        <div class="hidden mb-6 md:block">
+
+            <h4 class=" font-bold " >Get connected with us on social networks:</h4>
+        </div>
+
+        <div class=" flex items-center  gap-4 mb-6">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-google"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-github"></i>
+
+        </div>
+        </div>
+       
+
+        <div class=" grid sm:grid-cols-1 md:grid-cols-1 lg:grid-cols-4 ">
+            <div class="text-center">
+                <h3  class="font-bold mb-4"><i class="fa-solid fa-gem"></i> Company Name</h3>
+                <p>
+                    Here you can use rows and columns to organize your footer content. 
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                </p>
+            </div>
+
+            <div class="text-center">
+                <h3 class="font-bold mb-4" >PRODUCT</h3>
+                <a href="" class="block mb-4">Angular</a>
+                <a href="" class="block mb-4">React</a>
+                <a href="" class="block mb-4">Vue</a>
+                <a href="" class="block mb-4">Laravel</a>
+            </div>
+
+            <div class="text-center">
+                <h3 class="font-bold mb-4" >USEFUL LINKS</h3>
+                <a href="" class="block mb-4">Pricing</a>
+                <a href="" class="block mb-4">Settings</a>
+                <a href="" class="block mb-4">Orders</a>
+                <a href="" class="block mb-4">Help</a>
+            </div>
+
+            <div class="text-center">
+                <h3 class="font-bold mb-4" >CONTACT</h3>
+                <a href="" class="block mb-4"> <i class="fa-solid fa-house"></i>     New York, NY 10012, US</a>
+                <a href="" class="block mb-4"><i class="fa-solid fa-envelope"></i>    info@example.com</a>
+                <a href="" class="block mb-4"><i class="fa-solid fa-phone"></i> + 01 234 567 88</a>
+                <a href="" class="block mb-4"><i class="fa-solid fa-print"></i> + 01 234 567 88</a>
+
+            </div>
+        </div>
+        
+    </footer>
+</body>
+</html>
